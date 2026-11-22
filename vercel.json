@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/download",
+      "destination": "https://github.com/dorshitrit1306-lab/OGIL-Reborn-1223/releases/download/v1.0.0/win-unpacked.1.zip"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b16">
+  <meta name="description" content="הורדה רשמית של OGIL Reborn Launcher.">
+  <title>OGIL Reborn — הורדת הלאנצ׳ר</title>
+  <style>
+    :root { color-scheme: dark; --bg:#090b16; --panel:#11162a; --line:#252d4b; --text:#f4f6ff; --muted:#aab2ce; --accent:#8b5cf6; --cyan:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; display:grid; place-items:center; padding:28px 16px; font-family:Arial,Helvetica,sans-serif; color:var(--text); background:radial-gradient(ellipse at 50% 0%, #24204e 0%, var(--bg) 58%); }
+    .card { width:min(100%,680px); border:1px solid var(--line); border-radius:26px; padding:38px clamp(22px,6vw,54px); background:linear-gradient(160deg,rgba(20,26,49,.97),rgba(12,15,29,.98)); box-shadow:0 24px 90px #0008; text-align:center; }
+    .mark { width:70px;height:70px;margin:0 auto 18px;border-radius:22px;display:grid;place-items:center;font-size:29px;font-weight:900;letter-spacing:-2px;color:white;background:linear-gradient(135deg,var(--accent),var(--cyan));box-shadow:0 10px 35px #6d5df655; }
+    .eyebrow { color:#a78bfa;font-size:12px;font-weight:700;letter-spacing:3px;margin:0 0 12px; }
+    h1 { margin:0;font-size:clamp(34px,8vw,52px);letter-spacing:-1.5px; }
+    .sub { margin:12px 0 28px;color:var(--muted);font-size:16px;line-height:1.7; }
+    .download { display:inline-flex;align-items:center;justify-content:center;gap:11px;width:100%;max-width:390px;padding:17px 22px;border-radius:14px;text-decoration:none;color:white;font-size:18px;font-weight:800;background:linear-gradient(100deg,#7544e8,#377eea);box-shadow:0 10px 30px #6045d944;transition:transform .15s,filter .15s; }
+    .download:hover { transform:translateY(-2px);filter:brightness(1.1); }
+    .meta { margin:15px 0 0;color:#8f99b8;font-size:13px; }
+    .divider { height:1px;background:var(--line);margin:30px 0 22px; }
+    .steps { display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center; }
+    .step { padding:14px 8px;border:1px solid var(--line);border-radius:14px;background:#ffffff05; }
+    .num { width:27px;height:27px;margin:0 auto 9px;border-radius:50%;display:grid;place-items:center;background:#30265b;color:#c4b5fd;font-size:13px;font-weight:800; }
+    .step b { display:block;font-size:13px;margin-bottom:5px; }
+    .step small { color:var(--muted);font-size:12px;line-height:1.5; }
+    footer { margin-top:25px;color:#687391;font-size:11px; }
+    @media(max-width:520px){.card{padding:30px 18px}.steps{grid-template-columns:1fr}.step{display:flex;align-items:center;text-align:right;gap:12px}.num{margin:0;flex:0 0 27px}}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="mark" aria-hidden="true">OG</div>
+    <p class="eyebrow">OFFICIAL LAUNCHER</p>
+    <h1>OGIL Reborn</h1>
+    <p class="sub">הורדה של הלאנצ׳ר הרשמי.<br>כל קובצי ההפעלה והתמיכה נמצאים בחבילה אחת.</p>
+    <a class="download" href="/download" aria-label="הורדת OGIL Reborn Launcher">
+      <span aria-hidden="true">⬇</span>
+      <span>הורדת OGIL Reborn</span>
+    </a>
+    <p class="meta">Windows · ZIP · כ־110MB · גרסה 1.0.0</p>
+    <div class="divider"></div>
+    <section class="steps" aria-label="הוראות התקנה">
+      <div class="step"><span class="num">1</span><div><b>הורד</b><small>שמור את קובץ ה־ZIP במחשב</small></div></div>
+      <div class="step"><span class="num">2</span><div><b>חלץ הכול</b><small>לחץ על ZIP ואז על ״חלץ הכול״</small></div></div>
+      <div class="step"><span class="num">3</span><div><b>הפעל</b><small>פתח את OGIL Reborn Launcher.exe</small></div></div>
+    </section>
+    <footer>OGIL Reborn · אתר הורדות</footer>
+  </main>
+</body>
+</html>
